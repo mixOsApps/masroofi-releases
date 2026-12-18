@@ -1,7 +1,7 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.35.0",
-    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.35.0/masroofi-1.35.0.apk",
-    "releaseNotes":  "After you add a transaction, fund, bill or wallet, the list now jumps to it and highlights it, so you no longer have to scroll to find what you just added.",
+    "versionCode":  26,
+    "versionName":  "1.37.0",
+    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.0/masroofi-1.37.0.apk",
+    "releaseNotes":  "Hold: pick the contributor from pills; Fully Funded goals show their total; installment \"This month\" shows its balance; savings Release can be Partial or Full",
     "forceUpdate":  false
 }
