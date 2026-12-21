@@ -1,7 +1,7 @@
 {
-    "versionCode":  26,
-    "versionName":  "1.37.0",
-    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.0/masroofi-1.37.0.apk",
-    "releaseNotes":  "Hold: pick the contributor from pills; Fully Funded goals show their total; installment \"This month\" shows its balance; savings Release can be Partial or Full",
+    "versionCode":  27,
+    "versionName":  "1.37.1",
+    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.1/masroofi-1.37.1.apk",
+    "releaseNotes":  "Library updates: newer Kotlin, Compose and biometric unlock under the hood; the fingerprint prompt now shows the app icon.",
     "forceUpdate":  false
 }
