@@ -1,7 +1,7 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.37.1",
-    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.1/masroofi-1.37.1.apk",
-    "releaseNotes":  "Library updates: newer Kotlin, Compose and biometric unlock under the hood; the fingerprint prompt now shows the app icon.",
+    "versionCode":  28,
+    "versionName":  "1.37.2",
+    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.2/masroofi-1.37.2.apk",
+    "releaseNotes":  "Safer data: if the database is ever damaged while the app is open, the file is now kept and your newest backup is restored at the next start.",
     "forceUpdate":  false
 }
