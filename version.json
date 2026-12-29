@@ -1,7 +1,7 @@
 {
-    "versionCode":  28,
-    "versionName":  "1.37.2",
-    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.37.2/masroofi-1.37.2.apk",
-    "releaseNotes":  "Safer data: if the database is ever damaged while the app is open, the file is now kept and your newest backup is restored at the next start.",
+    "versionCode":  29,
+    "versionName":  "1.38.0",
+    "apkUrl":  "https://github.com/mixOsApps/masroofi-releases/releases/download/v1.38.0/masroofi-1.38.0.apk",
+    "releaseNotes":  "Gas allowance: gas added to an order in Client Database now arrives as its own income card, separate from the commission and tip.",
     "forceUpdate":  false
 }
